@@ -4,10 +4,10 @@ A collection of various details and specifications for the internal workings of 
 
 If a specific topic appears to be lacking in detail, clarity, accuracy, or existence, make sure to [create an issue](https://github.com/FrankTheBoxMonster/LoL-Sandbox-Wiki/issues) about it if one does not exist already, describing what you would like to see.  If a similar issue already exists, comment on the issue if you see something being left out.
 
-Topics that are on the table:
+Topics that are on the table, pretty much anything related to:
 
- * pretty much anything related to sandbox projects
- * pretty much anything on the more technical sides of League
+ * sandbox projects
+ * the more technical sides of League
  * sandbox lore storytimes
  * bug histories and theories/explanations
  * special interactions or implementation details of certain spells or mechanics
