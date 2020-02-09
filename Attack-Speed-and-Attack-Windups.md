@@ -113,7 +113,10 @@ Below is a table of high attack speeds, the bonus attack speeds required to cut 
 |15|0.5000|2.0000|220.00%|       20.00%| 500.00|
 |16|0.5333|1.8750|200.00%|       17.65%| 441.25|
 |17|0.5667|1.7647|182.35%|       15.68%| 392.00|
-|18|0.6000|1.6667|166.67%|\<total value>|4166.75|
+|18|0.6000|1.6667|166.67%|       14.04%| 350.96|
+|19|0.6333|1.5789|152.63%|       12.63%| 315.75|
+|20|0.6667|1.5000|140.00%|       11.43%| 285.75|
+|21|0.7000|1.4286|128.57%|\<total value>|3214.29|
 |--|------|------|-------|-------------|-------|
 |42|1.4000|0.7143| 14.29%|        2.66%|  66.50|
 |43|1.4333|0.6977| 11.63%|        2.54%|  63.50|
@@ -123,6 +126,6 @@ Below is a table of high attack speeds, the bonus attack speeds required to cut 
 |47|1.5667|0.6383|  2.13%|        2.13%|  53.25|
 |48|1.6000|0.6250|  0.00%|        0.00%|   0.00|
 
-From this, you can see that your first Dagger will take off 5 cooldown frames, while your last cooldown frame takes over 2.5 Daggers alone.  This means you *really* shouldn't worry about getting to max attack speed, since it skyrockets in gold inefficiency.
+From this, you can see that your first Dagger will take off 5 cooldown frames, while the jump down from 21 frames to 20 frames takes a full Dagger, with your last cooldown frame taking over 2.5 Daggers alone.  This means you *really* shouldn't worry about getting to max attack speed, since it skyrockets in gold inefficiency.
 
 However, there's an additional issue in the game, where it never actually gets you to 2.50 attack speed.  Something in the "next frame" rounding causes the game to always take at least 13 frames to complete an attack at 2.50 attack speed, instead of the expected 12 frames.  This means that **any attack speed over ~2.31 is *completely* wasted**.
