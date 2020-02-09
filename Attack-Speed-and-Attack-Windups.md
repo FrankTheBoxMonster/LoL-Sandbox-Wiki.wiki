@@ -105,7 +105,7 @@ These rules also apply to attack speed, which causes a very significant quirk (a
 
 Below is a table of high attack speeds, the bonus attack speeds required to cut off each frame with 0.625 base attack speed, and the gold value for that frame (using Dagger's 300 gold = 12% bonus):
 
-|frames|cooldown|attack speed|total bonus|bonus for frame|total gold|gold for|total in Daggers|Daggers for frame|
+|frames|cool down|attack speed|total bonus|bonus for frame|total gold|gold for frame|total in Daggers|Daggers for frame|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |12|0.4000|2.5000|300.00%|  30.77%|7500.00|  769.25|25.00|  2.56|
 |13|0.4333|2.3077|269.23%|  26.37%|6730.75|  659.25|22.44|  2.20|
