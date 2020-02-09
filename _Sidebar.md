@@ -1,7 +1,6 @@
-[Home](Home)
+# [Home](Home)
 
----
-[Basic Attacks](Basic-Attacks)
+### [Basic Attacks](Basic-Attacks)
  * [Attack Speed](Attack-Speed)
----
-[Buffs](Buffs)
+
+### [Buffs](Buffs)
